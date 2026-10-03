@@ -60,7 +60,7 @@ Die Einstellungsleiste steht über der Anweisungsliste.
 
 ### Gerät
 
-Der Anschluss am IC-Gehäuse, an dem der Logic Sorter hängt: `d0` bis `d5`. `db` ist das Gerät, in dem der Chip selbst steckt.
+Der Anschluss am IC-Gehäuse, an dem der Logic Sorter hängt: `d0` bis `d5`. `db` ist das der IC Sockel, in dem der Chip selbst steckt.
 
 ### Speicher leeren (clr)
 
