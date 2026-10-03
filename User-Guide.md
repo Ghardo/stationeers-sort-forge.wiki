@@ -2,7 +2,7 @@
 
 # SortForge – User Guide
 
-SortForge builds programs for the **Logic Sorter** in Stationeers and exports them as IC10 code. Instead of shifting bits by hand, you put the filters together in a list and copy the finished code onto your IC chip.
+SortForge builds programs for the **Logic Sorter** in Stationeers and exports them as IC10 code. 
 
 **Open it in your browser:** https://ghardo.github.io/stationeers-sort-forge/
 
