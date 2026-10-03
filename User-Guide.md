@@ -61,7 +61,7 @@ The settings bar sits above the instruction list.
 
 ### Device
 
-The IC housing port the Logic Sorter is connected to: `d0` to `d5`. `db` is the device the chip itself is inserted into.
+The IC housing port the Logic Sorter is connected to: `d0` to `d5`. `db` is the IC Socket the chip itself is inserted into.
 
 ### Clear memory (clr)
 
