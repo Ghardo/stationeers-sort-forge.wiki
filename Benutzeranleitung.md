@@ -2,8 +2,7 @@
 
 # SortForge – Benutzeranleitung
 
-SortForge erstellt Programme für den **Logic Sorter** in Stationeers und gibt sie als IC10-Code aus. Statt Bits von Hand zu verschieben, stellst du die Filter in einer Liste zusammen und kopierst den fertigen Code auf deinen IC-Chip.
-
+SortForge erstellt Programme für den **Logic Sorter** in Stationeers und gibt sie als IC10-Code aus. 
 **Direkt im Browser öffnen:** https://ghardo.github.io/stationeers-sort-forge/
 
 Es ist keine Installation und kein Konto nötig. Deine Einstellungen und Anweisungen werden automatisch im Browser gespeichert und sind beim nächsten Besuch wieder da.
